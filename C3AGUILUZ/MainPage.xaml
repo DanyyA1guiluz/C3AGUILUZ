@@ -1,0 +1,63 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="C3AGUILUZ.MainPage"
+             BackgroundColor="#09090B"
+             Title="Promedio">
+
+    <ScrollView>
+        <VerticalStackLayout Spacing="16" Padding="28,40" VerticalOptions="Center">
+
+            <Label Text="PROMEDIO SEMESTRAL"
+                   FontSize="22"
+                   FontAttributes="Bold"
+                   CharacterSpacing="2"
+                   TextColor="#C084FC"
+                   HorizontalOptions="Center" />
+
+            <Label Text="Ingrese las 5 calificaciones del alumno"
+                   FontSize="13"
+                   TextColor="#71717A"
+                   HorizontalOptions="Center"
+                   Margin="0,-10,0,15" />
+
+            <Border Stroke="#27272A" StrokeThickness="1" BackgroundColor="#18181B" Padding="2" StrokeShape="RoundRectangle 10">
+                <Entry x:Name="txtNota1" Placeholder="Calificación 1" PlaceholderColor="#52525B" TextColor="#F4F4F5" Keyboard="Numeric" />
+            </Border>
+
+            <Border Stroke="#27272A" StrokeThickness="1" BackgroundColor="#18181B" Padding="2" StrokeShape="RoundRectangle 10">
+                <Entry x:Name="txtNota2" Placeholder="Calificación 2" PlaceholderColor="#52525B" TextColor="#F4F4F5" Keyboard="Numeric" />
+            </Border>
+
+            <Border Stroke="#27272A" StrokeThickness="1" BackgroundColor="#18181B" Padding="2" StrokeShape="RoundRectangle 10">
+                <Entry x:Name="txtNota3" Placeholder="Calificación 3" PlaceholderColor="#52525B" TextColor="#F4F4F5" Keyboard="Numeric" />
+            </Border>
+
+            <Border Stroke="#27272A" StrokeThickness="1" BackgroundColor="#18181B" Padding="2" StrokeShape="RoundRectangle 10">
+                <Entry x:Name="txtNota4" Placeholder="Calificación 4" PlaceholderColor="#52525B" TextColor="#F4F4F5" Keyboard="Numeric" />
+            </Border>
+
+            <Border Stroke="#27272A" StrokeThickness="1" BackgroundColor="#18181B" Padding="2" StrokeShape="RoundRectangle 10">
+                <Entry x:Name="txtNota5" Placeholder="Calificación 5" PlaceholderColor="#52525B" TextColor="#F4F4F5" Keyboard="Numeric" />
+            </Border>
+
+            <Button Text="Calcular Promedio"
+                    Clicked="OnCalcularPromedioClicked"
+                    BackgroundColor="#C084FC"
+                    TextColor="#09090B"
+                    FontAttributes="Bold"
+                    CornerRadius="10"
+                    HeightRequest="48"
+                    Margin="0,12,0,0" />
+
+            <Label x:Name="lblResultado"
+                   FontSize="18"
+                   FontAttributes="Bold"
+                   TextColor="#4ADE80"
+                   HorizontalOptions="Center"
+                   Margin="0,15,0,0" />
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
